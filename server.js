@@ -2,6 +2,7 @@ import { connectDB } from './config/connectDb.js';
 import { config } from 'dotenv';
 import express from 'express';
 import studentRoute from './routes/studentRoute.js';
+import authRoute from './routes/authRoute.js';
 
 config();
 
@@ -19,3 +20,4 @@ app.get('/', (req, res) => {
 });
 
 app.use('/api/student', studentRoute);
+app.use('/api/auth', authRoute);
